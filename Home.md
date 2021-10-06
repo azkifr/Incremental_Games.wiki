@@ -137,7 +137,7 @@ Upgrade item memiliki button untuk ditekan dan akan mengupgrade item
 1. **Technical Design**
   1. _ **Class Diagram** _
 
-![](https://drive.google.com/file/d/13ZilbeaXB0V07DVJGPZASneQy_EFhXKU/view?usp=sharing)
+![](https://ibb.co/XXyWHR9)
 
   1. _ **Activity Diagram** _
 
