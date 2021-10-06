@@ -137,11 +137,11 @@ Upgrade item memiliki button untuk ditekan dan akan mengupgrade item
 1. **Technical Design**
   1. _ **Class Diagram** _
 
-![](RackMultipart20211006-4-q7eh20_html_86cbaa0190b187e7.png)
+![](https://drive.google.com/file/d/13ZilbeaXB0V07DVJGPZASneQy_EFhXKU/view?usp=sharing)
 
   1. _ **Activity Diagram** _
 
-![](RackMultipart20211006-4-q7eh20_html_aed9c1c215521946.png)
+![](https://drive.google.com/file/d/13_0BMRhCkVvcgkTt5Hs2FSsqaecIPbbq/view?usp=sharing)
 
 1. **Administrative Data**
   1. _ **Other** _
