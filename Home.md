@@ -137,11 +137,11 @@ Upgrade item memiliki button untuk ditekan dan akan mengupgrade item
 1. **Technical Design**
   1. _ **Class Diagram** _
 
-![](https://ibb.co/XXyWHR9)
+![](https://github.com/azkifr/Incremental_Games/blob/main/Incremental%20Game.drawio.png)
 
   1. _ **Activity Diagram** _
 
-![](https://drive.google.com/file/d/13_0BMRhCkVvcgkTt5Hs2FSsqaecIPbbq/view?usp=sharing)
+![](https://github.com/azkifr/Incremental_Games/blob/main/chart.drawio.png)
 
 1. **Administrative Data**
   1. _ **Other** _
